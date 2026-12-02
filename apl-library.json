@@ -1,0 +1,20 @@
+{
+  "name": "meilisearch",
+  "package": "meilisearch",
+  "version": "1.0.0",
+  "title": "مكتبة meilisearch — بحث ميلي للغة APL",
+  "description": "بحث ميلي. كلمات عربية للغة APL تلف حزمة meilisearch.",
+  "entry": "meilisearch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "meilisearch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "meilisearch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-meilisearch"
+}
